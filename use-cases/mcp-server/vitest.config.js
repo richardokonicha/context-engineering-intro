@@ -1,4 +1,7 @@
 import { defineConfig } from 'vitest/config'
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 export default defineConfig({
   test: {
@@ -6,4 +9,4 @@ export default defineConfig({
     globals: true,
     setupFiles: ['./tests/setup.ts'],
   },
-})
+});
